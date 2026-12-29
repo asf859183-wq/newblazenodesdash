@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sign in</title><link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="premium.css"></head>
+<body><div class="auth">
+ <section class="auth-l"><a class="brand" href="index.html"><span class="brand-mark"></span><span class="brand-name" style="color:#fff"></span></a>
+  <div><h2>Your own server,<br><span class="g">live in about a minute.</span></h2><p id="tag">Pick an operating system, choose a location and open a persistent terminal right in your browser.</p>
+   <div class="auth-pts"><div><i data-icon="bolt"></i><span><b>Live provisioning</b><small>Watch your server deploy step by step.</small></span></div>
+    <div><i data-icon="server"></i><span><b>Many Linux distributions</b><small>Ubuntu, Debian, Rocky, Alma, Arch and more.</small></span></div>
+    <div><i data-icon="shield"></i><span><b>Isolated and secure</b><small>KVM machines or LXC containers with full root access.</small></span></div></div></div>
+  <small style="color:#6b7789">Free plan · no credit card</small></section>
+ <section class="auth-r"><div class="auth-box">
+  <h1 id="ttl">Welcome back</h1><p class="sub" id="sb">Sign in to manage your servers.</p>
+  <div class="tabs"><button type="button" id="tIn">Sign in</button><button type="button" id="tUp">Create account</button></div>
+  <form id="f" novalidate>
+   <div class="field"><label for="em">Email</label><input id="em" type="email" autocomplete="email" placeholder="you@example.com" required><div class="hint" id="emH"></div></div>
+   <div class="field"><label for="pw">Password</label><div class="pwf"><input id="pw" type="password" autocomplete="current-password" required><button type="button" id="eye">Show</button></div>
+    <div class="str hidden" id="str"><i></i><i></i><i></i><i></i></div><div class="hint" id="pwH"></div></div>
+   <div class="field hidden" id="cfW"><label for="cf">Confirm password</label><input id="cf" type="password" autocomplete="new-password"><div class="hint" id="cfH"></div></div>
+   <div class="err hidden" id="er" role="alert"></div>
+   <button class="btn btn-p full" id="go" style="padding:12px">Sign in</button>
+  </form>
+  <p class="auth-foot" id="setup"></p>
+ </div></section></div>
+<script src="store.js"></script><script src="auth.js"></script><script src="fx.js"></script></body></html>
